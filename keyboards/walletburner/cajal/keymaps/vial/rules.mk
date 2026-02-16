@@ -9,3 +9,6 @@ KEY_OVERRIDE_ENABLE = no
 CAPS_WORD_ENABLE = no
 LAYER_LOCK_ENABLE = no
 REPEAT_KEY_ENABLE = no
+
+# This keyboard only has RGB underglow, not backlight LEDs
+BACKLIGHT_ENABLE = no

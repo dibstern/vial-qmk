@@ -2,7 +2,7 @@
   "name": "Cajal",
   "vendorId": "0x5742",
   "productId": "0x6361",
-  "lighting": "qmk_backlight_rgblight",
+  "lighting": "qmk_rgblight",
   "matrix": {
     "rows": 4,
     "cols": 14
